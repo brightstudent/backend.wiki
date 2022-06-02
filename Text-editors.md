@@ -3,6 +3,6 @@ IDE stands for Integrated Development Environment. IDE is an open source softwar
 
 ##  What is a text editor
 
-_Source:_ [shorturl.at/quIOT]http://www.differencebetween.net/technology/difference-between-ide-and-text-editor/#:~:text=full%2Dfeatured%20IDE.-,A%20text%20editor%20is%20simply%20a%20computer%20program%20and%20a,to%20build%20and%20test%20software.
+_Source:_ [shorturl.at/quIOT]: http://www.differencebetween.net/technology/difference-between-ide-and-text-editor/#:~:text=full%2Dfeatured%20IDE.-,A%20text%20editor%20is%20simply%20a%20computer%20program%20and%20a,to%20build%20and%20test%20software.
 
 
