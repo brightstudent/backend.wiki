@@ -17,7 +17,7 @@ Date your food is een concept waar je restaurants in de buurt visueel kunt ontde
 
 ### Doelgroep
 
-Dit concept zou goed kunnen werken voor foodies, food reviewers en city trippers.
+Dit concept is bedoeld voor foodies, food reviewers en city trippers. Je ziet op de app namelijk meteen wat je op je bord kun verwachten. En in de detail pagina kun je ook nog eens zien wat je er aan kwijt bent.
 
 ### Interface schermen
 ![](https://github.com/brightstudent/tech-wiki/blob/main/images/important-screens.png?raw=true)
