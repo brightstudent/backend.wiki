@@ -18,5 +18,3 @@ The purpose of a commit message is to summarize the changes made to the code. Th
 > 7. Use the body to explain what and why vs. how
 
 GitHub provides ways to see what has changed in a commit. A good commit message is a summary message of what has changed. The log message is arguably the most important part of a commit, because it's the only place that states not only what changed, but why did it change.
-
-What goes into a good commit message? First, it must be short. Typically, you'll be viewing commit messages in the context of Git's commit log. Think of the commit log as a news feed for your project, in which the log message is the headline for each commit. A good headline doesn't have to tell the whole story, but it should tell you enough to know what the story is about before you read it.
