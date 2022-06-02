@@ -1,0 +1,3 @@
+# Version control
+Version control is a system that keeps track of changes in files over a period of time. There are numerous benefits to adopting version control, including the ability to quickly recover previous versions, compare newer versions to previous ones, and determine who is the last person that edited the project. There are various types of version control, however I'll be using Distributed Version Control Systems (DVCSs). 
+DVCS allows you not only to access the most recent modifications, but also makes it possible to obtain the repository's whole history. That’s very handy in case a server fails. Because any of the client repositories can be sent to the server to recover it. Each clone is actually a full backup of all data.
