@@ -8,7 +8,7 @@ For my project I'll be using Github as my DVCS. This is a well-known and widely 
 ## Commits 
 The purpose of a commit message is to summarize the changes made to the code. This summary should help you and your team understand what is happening during the course of development. The information we put in a message should therefore be valuable and useful to the people who will be reading it, including yourself.
 
-Tips for achieving this as provided by [Chris Beams](https://cbea.ms/git-commit/) are:  
+[Chris Beams](https://cbea.ms/git-commit/) advices the following steps for achieving this:  
 > 1. Separate subject from body with a blank line
 > 2. Limit the subject line to 50 characters
 > 3. Capitalize the subject line
