@@ -1,0 +1,81 @@
+# API's
+## What is an API
+Consider an API to be a restaurant menu. The menu includes a list of available meals as well as a description of each item. When you indicate the menu items you want, the restaurant's kitchen prepares them and serves them to you. You have no idea how the restaurant prepares the food, and you don't need to.
+Similarly, an API has a collection of actions that developers may utilize, as well as an explanation of what they perform. The developer does not need to understand how an operating system constructs and displays a "Save As" dialog box, for example. They only need to be aware that it is accessible for usage in their app.
+
+## API's that I use
+
+### Fetch API 
+I use fetch to get and print pictures of different restaurants. 
+```JavaScript
+
+// gets data from database
+fetch("/api/restaurants")
+  .then((res) => res.json())
+  .then(init);
+
+```
+
+
+```JavaScript
+
+function init(restaurants) {
+  const parent = document.querySelector("#option #images");
+  const optionName = document.querySelector("#option .name a");
+  const optionLocation = document.querySelector("#option .location");
+
+  const rejectBtn = document.querySelector("#reject");
+  const saveBtn = document.querySelector("#save");
+
+  let index = 0;
+  function displayRestaurant(idx) {
+    // If restaurant is set and not empty
+    if (restaurants && restaurants.length) {
+      // clear previous images if any
+      // if has any child then remove the child
+      while (parent.firstChild) {
+        parent.removeChild(parent.firstChild);
+      }
+      // % modulo creates a loop for the array
+      const restaurant = restaurants[idx % restaurants.length];
+      restaurant.pictures.forEach((pic) => {
+        const img = document.createElement("img");
+        img.src = pic;
+        img.draggable = false;
+        parent.append(img);
+        parent.scrollLeft = 0;
+      });
+      optionName.textContent = restaurant.name;
+      optionName.href = "/restaurants/" + restaurant.slug;
+      optionLocation.textContent = restaurant.location;
+    }
+  }
+  // displayRestaurant(index);
+
+  rejectBtn.addEventListener("click", () => {
+    displayRestaurant(++index);
+  });
+
+  // prints the data
+  saveBtn.addEventListener("click", async () => {
+    const request = {
+      favorite: restaurants[index % restaurants.length]._id, 
+      user: localStorage.getItem('email')
+    }
+    // save fav on the server
+    await fetch("/api/favorites", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(request),
+    });
+    displayRestaurant(++index);
+  });
+}
+
+```
+
+**Source**
+
+https://www.mulesoft.com/resources/api/what-is-an-api
