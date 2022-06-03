@@ -6,7 +6,8 @@ Similarly, an API has a collection of actions that developers may utilize, as we
 ## API's that I use
 
 ### Fetch API 
-I use fetch to get and print pictures of different restaurants. 
+I use fetch to get and print pictures of different restaurants. Then I use it once again inside the function to save a restaurant to my favorites page. 
+ 
 ```JavaScript
 
 // gets data from database
