@@ -9,9 +9,11 @@ When you use a template engine to create a server-side application, the template
 
 ### EJS 
 **Pros**
+
 EJS is a very fast templating engine, especially when compared to Handlebars, which is a bit slower. Another advantage is that EJS uses the same lexicon and logic as JavaScript, so if you understand JavaScript, you can jump right into EJS. As a result, EJS is also quite quick to learn if you're just getting started with a templating engine. EJS also has a slime foutafhandeling at his disposal. EJS specifies not only that there is a mistake, but also in which rule and what the possibility of the mistake is.
 
 **Cons**
+
 EJS can be difficult to read and understand, especially when the page becomes packed with characters like % = % >. This can make it difficult to work with at times. Furthermore, EJS lacks typical block capabilities, which allows you to use code fragments on other pages. This capability can be added using a library, however it is much easier if it comes standard with the templating engine.
 
 ### PUG
