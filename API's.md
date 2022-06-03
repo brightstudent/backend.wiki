@@ -104,7 +104,7 @@ const unsplash = require("unsplash-js");
 const fetch = require("node-fetch");
 ```
 
-This API needs an accesskey which you can require by making an account. To secure the acceskey, I made sure to included it to my dotenv file.
+This API needs an accesskey which you can require by making an account. To secure the acceskey, I made sure to included it to my dotenv file. After that I could make a request using the `query:food` to get 10 pictures from the first page and render a random one on my login screen.
 
 ```javascript
 app.get("/login", async (req, res) => {
