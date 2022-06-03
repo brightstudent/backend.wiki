@@ -39,7 +39,7 @@ Comes configured and ready to go (if you agree with the rules it enforces)*
 * Very extensible and has many plugins available
 * Easy to understand output
 * Includes many rules not available in other linters, making ESLint more useful for detecting problems
-* Best ES6 support, and also the only tool to support [JSX](https://jsx.github.io/)
+* Best ES6 support, and also the only tool to support JSX
 * Supports custom reporters
 
 **Cons**
@@ -49,4 +49,6 @@ Comes configured and ready to go (if you agree with the rules it enforces)*
 ### My Choice 
 My choose ESLint over the others. JSLint is strict and not configurable, whereas JSHint is lacking the extension mechanism. ESLint checks your code for bugs and other problems as well. ESLint is also the obvious choice since we are expected to use ES6 (or ES2015). Of all the tools mentioned, it has the widest support for ES6 features.
 
+**Source**
+https://www.sitepoint.com/comparison-javascript-linting-tools/#:~:text=JSLint%20is%20strict%20and%20not,and%20other%20problems%20as%20well.
 
