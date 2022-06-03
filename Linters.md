@@ -13,7 +13,7 @@ Linters and formatters are tools for cleaning up your code. This guarantees that
 
 ### JSLint
 **Pros**
-*Comes configured and ready to go (if you agree with the rules it enforces)
+* Comes configured and ready to go (if you agree with the rules it enforces)
 
 **Cons**
 * JSLint doesn’t have a configuration file, which can be problematic if you need to change the settings
