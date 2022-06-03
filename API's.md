@@ -97,8 +97,29 @@ startBtn.addEventListener('click', saveEmail)
 ```
 ### My public API
 For my public API I use unsplash to generate random food foto's on my "login-screen".
-First I had to [install the unsplash package](https://github.com/unsplash/unsplash-js#dependencies) and node-fetch.
- 
+First I had to [install the unsplash package](https://github.com/unsplash/unsplash-js#dependencies) and node-fetch. Then require those packages on my server.
+
+```javascript
+const unsplash = require("unsplash-js");
+const fetch = require("node-fetch");
+```
+
+This API needs an accesskey which you can require by making an account. To secure the acceskey, I made sure to included it to my dotenv file.
+
+```javascript
+app.get("/login", async (req, res) => {
+  const api = unsplash.createApi({
+    accessKey: process.env.UNSPLASH_KEY,
+    fetch,
+  });
+  const splashResponse = await api.search.getPhotos({query: 'food', page: 1, perPage: 10});
+  const pics = splashResponse.response.results
+  const randomIndex = Math.floor(Math.random() * 43) % pics.length
+  res.render("pages/login", 
+    {backgroundImage: pics[randomIndex].urls.regular}
+  );
+});
+```
 
 **Source**
 
