@@ -18,3 +18,21 @@ Each restaurant is displayed as a carousel of photos in my app. Clicking on the 
 If JavaScript is enabled, the two buttons on top of the carousel become active, allowing the user to navigate the carousel by just clicking on the sides. 
 
 ![JS On](https://github.com/brightstudent/backend/blob/main/assets/static/scr2.png?raw=true)
+
+```
+
+const slider = document.querySelector("#images");
+const previousBtn = document.querySelector("#option .previous");
+const nextBtn = document.querySelector("#option .next");
+
+
+nextBtn.addEventListener("click", () => {
+  slider.scrollLeft += 200;
+  console.log('next')
+});
+previousBtn.addEventListener("click", () => {
+  slider.scrollLeft -= 200;
+  console.log('back')
+});
+
+```JavaScript 
