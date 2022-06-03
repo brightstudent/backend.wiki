@@ -19,6 +19,7 @@ If JavaScript is enabled, the two buttons on top of the carousel become active, 
 
 ![JS On](https://github.com/brightstudent/backend/blob/main/assets/static/scr2.png?raw=true)
 
+In the code below you can see how the button function. By activating JavaScript the buttons get a class jsactive to get displayed. And each time the a button is clicked, 200px get added or subtracted from the scroll position. 
 
 ```JavaScript 
 const slider = document.querySelector("#images");
