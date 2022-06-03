@@ -95,7 +95,12 @@ function saveEmail (e) {
 
 startBtn.addEventListener('click', saveEmail)
 ```
+### My public API
+For my public API I use unsplash to generate random food foto's on my "login-screen".
+First I had to [install the unsplash package](https://github.com/unsplash/unsplash-js#dependencies) and node-fetch.
+ 
 
 **Source**
 
 https://www.mulesoft.com/resources/api/what-is-an-api
+https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
