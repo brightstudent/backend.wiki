@@ -19,8 +19,7 @@ If JavaScript is enabled, the two buttons on top of the carousel become active, 
 
 ![JS On](https://github.com/brightstudent/backend/blob/main/assets/static/scr2.png?raw=true)
 
-```
-
+```JavaScript 
 const slider = document.querySelector("#images");
 const previousBtn = document.querySelector("#option .previous");
 const nextBtn = document.querySelector("#option .next");
@@ -35,4 +34,4 @@ previousBtn.addEventListener("click", () => {
   console.log('back')
 });
 
-```JavaScript 
+```
