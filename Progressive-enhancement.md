@@ -10,3 +10,4 @@ The Progressive enhancement strategy consists of the following:
 * Enhanced behavior is provided by unobtrusive, externally linked JavaScript
 * End-user web browser preferences are respected
 
+![](https://github.com/brightstudent/backend/blob/main/assets/static/scr1.png?raw=true)
