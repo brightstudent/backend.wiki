@@ -13,8 +13,8 @@ The Progressive enhancement strategy consists of the following:
 ## My progressive enhancement
 Each restaurant is displayed as a carousel of photos in my app. Clicking on the carousel's right side will take you to the next photo, while clicking on the left will take you back to the previous photo. Normally, I would accomplish this by altering the picture source with javascript. However, in accordance with the PE strategy, I decided to adopt a different approach. To allow the user to see all of the pictures even if javascript isn't working, I made the parent element scrollable and placed all of the pictures adjacent to each other. 
 
-![](https://github.com/brightstudent/backend/blob/main/assets/static/scr1.png?raw=true)
+![JS Off](https://github.com/brightstudent/backend/blob/main/assets/static/scr1.png?raw=true)
 
 If JavaScript is enabled, the two buttons on top of the carousel become active, allowing the user to navigate the carousel by just clicking on the sides. 
 
-![](https://github.com/brightstudent/backend/blob/main/assets/static/scr2.png?raw=true)
+![JS On](https://github.com/brightstudent/backend/blob/main/assets/static/scr2.png?raw=true)
