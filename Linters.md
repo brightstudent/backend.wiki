@@ -34,13 +34,14 @@ Comes configured and ready to go (if you agree with the rules it enforces)*
 * No custom rule support
 
 ### ESLint
-Pros
+**Pros**
 * Flexible: any rule can be toggled, and many rules have extra settings that can be tweaked
 * Very extensible and has many plugins available
 * Easy to understand output
 * Includes many rules not available in other linters, making ESLint more useful for detecting problems
 * Best ES6 support, and also the only tool to support [JSX](https://jsx.github.io/)
 * Supports custom reporters
+
 **Cons**
 * Some configuration required
 * Slow, but not a hindrance
