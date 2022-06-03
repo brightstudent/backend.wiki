@@ -8,7 +8,7 @@ A text editor is simply a computer program and a tool used for text editing. It 
 ## Difference between IDE and Text Editor
 While the choice between a text editor and an IDE is surprisingly subjective, both are extremely different tools with distinct features and functions. A text editor is exactly what it sounds like: a simple text editor without the added bells and whistles of a full-featured IDE. A text editor is just a computer software and a tool for editing plain text. An IDE, on the other hand, is a full-fledged software environment that combines the essential developer tools needed to design and test software.
 
-#Which one to use
+# Which one to use
 ## SublimeText
 ### Voordelen
 SublimeText is a packed with functionality and still remains easy to use. SublimeText offers the simplicity of traditional text editors, with a sleek and incredibly fast user interface. Many developers find it easier to use than Vim, as it takes much less time to master the program.
