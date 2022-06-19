@@ -21,4 +21,4 @@
 # 👩 Client-side 
 * [Progressive Enhancement](https://github.com/brightstudent/backend/wiki/Progressive-enhancement)
 * [API's research](https://github.com/brightstudent/backend/wiki/API's)
-* Client-side Component
+* [Client-side Component] (https://github.com/brightstudent/backend/wiki/client-side-component)
