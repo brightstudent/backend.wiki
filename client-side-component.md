@@ -1,0 +1,2 @@
+# Client side component
+Client side refers to everything in a web application that is displayed or occurs on the client in web development (end user device). This includes what the user sees, such as text, images, and the rest of the user interface, as well as any actions performed by an application within the user's browser.
