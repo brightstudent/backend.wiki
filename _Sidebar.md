@@ -1,6 +1,6 @@
 # 💡 Concept
 * [Concept](https://github.com/brightstudent/backend/wiki/Concept#concept)
-* Target Audience (https://github.com/brightstudent/backend/wiki/Taget-audience)
+* [Target Audience] (https://github.com/brightstudent/backend/wiki/Taget-audience)
 * [Job Stories](https://github.com/brightstudent/backend/wiki/Job-stories)
 * Requirements
 * Design & Styling
