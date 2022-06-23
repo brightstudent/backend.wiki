@@ -3,7 +3,7 @@
 * [Target audience](https://github.com/brightstudent/backend/wiki/Taget-audience)
 * [Job Stories](https://github.com/brightstudent/backend/wiki/Job-stories)
 * Requirements
-* Design & Styling
+* [Design and styling](https://github.com/brightstudent/backend/wiki/Design-and-styling)
 * [Interface](https://github.com/brightstudent/backend/wiki/Interface)
 
 # 🧑‍💻 Configuration 
