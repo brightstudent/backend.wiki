@@ -8,7 +8,7 @@
 
 # 🧑‍💻 Configuration 
 * [Version Control](https://github.com/brightstudent/backend/wiki/Version-control)
-* Local Dev Environment
+* [Local dev environment ](https://github.com/brightstudent/backend/wiki/Text-editors)
 * [Linters](https://github.com/brightstudent/backend/wiki/Linters)
 * [Formatters](https://github.com/brightstudent/backend/wiki/Formatters)
 * [Deployment](https://github.com/brightstudent/backend/wiki/Deployment)
