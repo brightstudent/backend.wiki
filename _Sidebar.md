@@ -4,7 +4,7 @@
 * [Job Stories](https://github.com/brightstudent/backend/wiki/Job-stories)
 * Requirements
 * Design & Styling
-* Interface
+* [Interface](https://github.com/brightstudent/backend/wiki/Interface)
 
 # 🧑‍💻 Configuration 
 * [Version Control](https://github.com/brightstudent/backend/wiki/Version-control)
