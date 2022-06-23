@@ -15,7 +15,7 @@
 
 # 👷‍♀️ Server-side
 * [Templating engine](https://github.com/brightstudent/backend/wiki/Templating-engine)
-* Application structure
+* [Application structure](https://github.com/brightstudent/backend/wiki/Application-structure)
 * Database structure
 
 # 👩 Client-side 
