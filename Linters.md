@@ -50,6 +50,40 @@ Linters and formatters are tools for cleaning up your code. This guarantees that
 ### My Choice 
 My choose ESLint over the others. JSLint is strict and not configurable, whereas JSHint is lacking the extension mechanism. ESLint checks your code for bugs and other problems as well. ESLint is also the obvious choice since we are expected to use ES6 (or ES2015). Of all the tools mentioned, it has the widest support for ES6 features.
 
+### My configuration 
+```javascript
+module.exports = {
+	"env": {
+		"browser": true,
+		"commonjs": true,
+		"es2021": true
+	},
+	"extends": "eslint:recommended",
+	"parserOptions": {
+		"ecmaVersion": "latest"
+	},
+	"rules": {
+		"indent": [
+			"error",
+			"tab"
+		],
+		"linebreak-style": [
+			"error",
+			"unix"
+		],
+		"quotes": [
+			"error",
+			"double"
+		],
+		"semi": [
+			"error",
+			"always"
+		]
+	}
+};
+
+```
+
 **Source**
 https://www.sitepoint.com/comparison-javascript-linting-tools/#:~:text=JSLint%20is%20strict%20and%20not,and%20other%20problems%20as%20well.
 
