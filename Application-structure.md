@@ -29,6 +29,9 @@ First of all I created two separate controllers: one for the homepage and the ot
 ![Controllers](https://user-images.githubusercontent.com/70577787/176423346-43175ac3-7b1e-44e8-83e6-7ddb6bc690f9.png)
 
 To get this functionally from here to my server I use routes. Instead of requiring each route separately, I created an index.js file in my routes directory. This file exports both controllers using a function that contains two parameters `module.exports = (app, db) => {...}`. 
+The first parameter tells the server which router to use and the second parameter connects to my database.
+
+By doing this I minimized code duplication and I only need one rule of code to require and use my controllers `require('./routes')(app, db)`.
 
 ![Routes](https://user-images.githubusercontent.com/70577787/176423367-8b2916a9-0f27-4cb7-af21-eb712749a897.png)
 ![server.js](https://user-images.githubusercontent.com/70577787/176423428-b73de8e9-6266-4291-a499-b732e9d48a07.png)
