@@ -4,7 +4,7 @@ My structure consists of assets and views. Assets contains all my css and javasc
 ![Old structure](https://user-images.githubusercontent.com/70577787/176423114-434232d9-9fde-458d-bd52-1042a22f3bd2.png)
 
 ## New structure
-To make things even more structured I refined the application structure using the MVC model. 
+To make things even more structured I refined the application structure using the MVC model. I also cleaned up the assets file by creating a separate directory for my JavaScript files.
 
 ![New structure](https://user-images.githubusercontent.com/70577787/176425049-ff8cad30-18f4-4b45-9820-c92df0308559.png)
 
