@@ -10,7 +10,11 @@ To make things even more structured I refined the application structure using th
 
 
 ### MVC Model
+![MVC Model](https://user-images.githubusercontent.com/70577787/176437266-ea8a581c-1860-4c69-ac3e-15eb47e50686.png)
+
+
 Model-view-controller (MVC) is a design pattern that divides complex application architecture into three pieces with distinct responsibilities: data model (model), data presentation (view), and application logic (controller). Separating these elements improves code readability and reusability. It also implies that modifications to the user interface, for example, have no direct impact on the data model and vice versa.
+
 
 > * **Model:** Defines the representation of the information with which the application works. Raw data is given meaning by adding relationships between data and logic.
 > * **View:** Information is displayed through the View. User interface elements will be defined in this section. The view does not do any processing on the displayed data (such as computations, checks, etc.).
