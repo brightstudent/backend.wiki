@@ -1,13 +1,20 @@
 # Application structure
 My structure consists of assets and views. Assets contains all my css and javascript files including my images. Inside the view directory you can find two directories: views and partials. Pages contains all the html pages the user gets to see. Partials contains parts that are written in html and can be reused throughout the website using the templating engine (EJS).
-![image](https://user-images.githubusercontent.com/70577787/176423114-434232d9-9fde-458d-bd52-1042a22f3bd2.png)
 
+![Old structure](https://user-images.githubusercontent.com/70577787/176423114-434232d9-9fde-458d-bd52-1042a22f3bd2.png)
 
-## Version 2
+## New structure
 To make things even more structured I refined the application structure using the MVC model. 
+
+![New structure](https://user-images.githubusercontent.com/70577787/176425049-ff8cad30-18f4-4b45-9820-c92df0308559.png)
+
 
 ### MVC Model
 Model-view-controller (MVC) is a design pattern that divides complex application architecture into three pieces with distinct responsibilities: data model (model), data presentation (view), and application logic (controller). Separating these elements improves code readability and reusability. It also implies that modifications to the user interface, for example, have no direct impact on the data model and vice versa.
+
+> * **Model:** Defines the representation of the information with which the application works. Raw data is given meaning by adding relationships between data and logic.
+> * **View:** Information is displayed through the View. User interface elements will be defined in this section. The view does not do any processing on the displayed data (such as computations, checks, etc.).
+> * **Controller:** The controller processes and responds to events, which are usually the result of user actions.
 
 ![server.js](https://user-images.githubusercontent.com/70577787/176423428-b73de8e9-6266-4291-a499-b732e9d48a07.png)
 
