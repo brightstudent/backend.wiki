@@ -1,6 +1,5 @@
-# Concept
-## Date your food
-Date your food is een concept waar je restaurants in de buurt visueel kunt ontdekken. Je krijg gebaseerd op locatie restaurants te zien die je kunt afwijzen of toevoegen aan je favorieten lijst.
-* Er moet data worden opgehaald van een server om te presenteren aan de gebruiker
-* De data moet gefilterd worden gebaseerd op locatie.
-* De data kan in opgeslagen worden om later terug te vinden.
+# Date your food
+
+![image](https://user-images.githubusercontent.com/70577787/176637867-7e3c5833-41ea-4abd-93ff-4fdaf96a24c0.png)
+
+Date your food is een concept voor backpackers en city trippers om een snelle hap te vinden zonder te veel moeite. In plaats van eindeloos lopen en bij restaurants binnenkijken hoef je alleen je mobiel te pakken, de app te openen en je ziet meteen wat voor lekkers in de buurt te vinden is. De app werkt precies hetzelfde als een matchingsapp, zoals tinder.
