@@ -15,7 +15,7 @@
 * [Deployment](https://github.com/brightstudent/backend/wiki/Deployment)
 
 # 👷‍♀️ Server-side
-* [Templating engine]()
+* [Templating engines](https://github.com/brightstudent/backend/wiki/Templating-engines)
 * [Application structure](https://github.com/brightstudent/backend/wiki/Application-structure)
 * [Database structure](https://github.com/brightstudent/backend/wiki/Database-structure)
 
