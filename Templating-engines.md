@@ -34,7 +34,7 @@ EJS files are saved with the .ejs file extension.
 
 
 ## PUG
-PUG Syntax
+**PUG Syntax**
 ```PUG
   ul
     li
