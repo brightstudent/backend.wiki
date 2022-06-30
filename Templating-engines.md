@@ -32,3 +32,19 @@ EJS files are saved with the .ejs file extension.
 ```
 
 ## PUG
+
+```PUG
+  ul
+    li
+      a(href='/') Home
+    li
+      a(href='/page-1') Page 1
+    li
+      a(href='/page-2') Page 2
+
+  input.search(
+    type='text'
+    name='search'
+    placeholder='Enter a search term...'
+  )
+```
