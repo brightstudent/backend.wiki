@@ -4,7 +4,7 @@ Voor mijn app heb ik ervoor gekozen om de app alleen voor mobile te maken aangez
 
 ![](https://github.com/brightstudent/tech-wiki/blob/main/images/important-screens.png?raw=true)
 
-Hoe werkt het
+## Hoe werkt het
 1. klik op de rechterkant van de foto om de volgende foto te zien.
 2. klik op de naam van het restaurant om naar de detailpagina te gaan.
 3. heb je een leuke restaurant gevonden, klik dan op save om dat restaurant toe te voegen aan je favorieten lijst.
