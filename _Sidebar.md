@@ -7,7 +7,7 @@
 * [Interface](https://github.com/brightstudent/backend/wiki/Interface)
 
 # 🧑‍💻 Configuration 
-* [Code standards] ()
+* [Code standards](https://github.com/brightstudent/backend/wiki/Code-standrads)
 * [Version Control](https://github.com/brightstudent/backend/wiki/Version-control)
 * [Local dev environment ](https://github.com/brightstudent/backend/wiki/Text-editors)
 * [Linters](https://github.com/brightstudent/backend/wiki/Linters)
