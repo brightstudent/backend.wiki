@@ -59,7 +59,7 @@ In terms of functionality, the two engines are basically comparable, thus it boi
 
 PUG on the other hand requires no special characters or whatsoever. I find this quite difficult to master and I also strongly believe that this increases the risico for errors, since you can't easily tell where a declaration starts and end due to the the lack of characters. 
 
-Besides I chose to work with EJS for this project mainly because of its popularity in the world of code but also because it was highly recommended  by everyone else.  
+Besides I chose to work with EJS for this project mainly because of its popularity. Bedsides it was highly recommended  by everyone else.  
 <img width="1340" alt="image" src="https://user-images.githubusercontent.com/70577787/176701873-89e4cdb9-564f-4b30-b62f-cdfc3f1a3a4e.png">
 
 [source](https://www.npmtrends.com/ejs-vs-handlebars-vs-pug)
