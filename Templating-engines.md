@@ -13,6 +13,7 @@ EJS is one of the most popular template engines for JavaScript. One of the reaso
 It retains the syntax of HTML while allowing data interpolation, unlike Pug which uses a different syntax with indentation and spaces.
 EJS files are saved with the .ejs file extension.
 
+**EJS Syntax**
 ```EJS
 <% restaurants.forEach(function(restaurant){ %>
   <article>
@@ -31,6 +32,7 @@ EJS files are saved with the .ejs file extension.
   <% }) %>
 ```
 
+PUG Syntax
 ## PUG
 
 ```PUG
