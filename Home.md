@@ -1,4 +1,4 @@
-# Welkom to my project documentation.
+## Welkom to my project documentation.
 
 This is my school project for learning nodejs and building a liking feature for a matching app. 
 
