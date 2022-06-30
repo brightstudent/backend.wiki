@@ -32,9 +32,9 @@ EJS files are saved with the .ejs file extension.
   <% }) %>
 ```
 
-PUG Syntax
-## PUG
 
+## PUG
+PUG Syntax
 ```PUG
   ul
     li
