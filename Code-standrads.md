@@ -8,8 +8,6 @@ Coding standards are nothing but a collections of rules and guidelines that defi
 
 Without coding rules, each member of a team will develop their own coding style. In the foreseeable future, maintaining and debugging the code will be difficult.
 
-
-
 ### The Goal of Coding Standards:
 
 * A coding standard offers the programs developed by different people a consistent appearance.
@@ -19,6 +17,14 @@ Without coding rules, each member of a team will develop their own coding style.
 
 > Linters can be used to make all of this achievable.
 
+### Common Coding Standard Aspects:
+
+* Naming conventions define how your packages, classes, methods, variables, and so on should be named. (For example, camelCase, PascalCase, or snake case)
+* Folder and file Naming and Organization: This is how you should name and organise your files and folders.
+* Indentation and formatting: The code should be written in a consistent format and indentation.
+* Commenting and documentation: This allows code reviewers to better comprehend your code's functions and declarations.
+* Classes and Functions: This defines the behavior of classes and functions.
+* Testing: This outlines the method and tools to be used to test the codes.
 
 
 
