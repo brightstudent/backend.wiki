@@ -9,4 +9,8 @@ When you use a template engine to create a server-side application, the template
 
 ## EJS
 
+EJS is one of the most popular template engines for JavaScript. One of the reasons to choose it is that EJS code looks like pure HTML.
+It retains the syntax of HTML while allowing data interpolation, unlike Pug which uses a different syntax with indentation and spaces.
+EJS files are saved with the .ejs file extension.
+
 ## PUG
