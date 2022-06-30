@@ -34,6 +34,8 @@ EJS files are saved with the .ejs file extension.
 
 
 ## PUG
+PUG, or pug.js, is a Javascript library that was originally known as JADE. It is a simple template engine that is used to make HTML more understandable. One advantage of PUG is that it enables developers to create reusable HTML documents by dynamically retrieving data from the API.
+
 **PUG Syntax**
 ```PUG
   ul
@@ -52,6 +54,12 @@ EJS files are saved with the .ejs file extension.
 ```
 
 ## My choice
+
+In terms of functionality, the two engines are basically comparable, thus it boils down to whatever syntax you prefer. Personally I prefer the syntax provided by EJS because it's nothing else but JavaScript added to my HTML using some special characters. It might not look the prettiest, but I believe it's easier to write, read and mainly spot errors unlike PUG. 
+
+PUG on the other hand requires no special characters or whatsoever. I find this quite difficult to master and I also strongly believe that this increases the risico for errors, since you can't easily tell where a declaration starts and end due to the the lack of characters. 
+
+Besides I chose to work with EJS for this project mainly because of its popularity in the world of code but also because it was highly recommended  by everyone else.  
 <img width="1340" alt="image" src="https://user-images.githubusercontent.com/70577787/176701873-89e4cdb9-564f-4b30-b62f-cdfc3f1a3a4e.png">
 
 [source](https://www.npmtrends.com/ejs-vs-handlebars-vs-pug)
