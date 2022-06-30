@@ -2,7 +2,7 @@
 * [Concept](https://github.com/brightstudent/backend/wiki/Concept#concept)
 * [Target audience](https://github.com/brightstudent/backend/wiki/Taget-audience)
 * [Job Stories](https://github.com/brightstudent/backend/wiki/Job-stories)
-* Requirements
+* [Requirements](https://github.com/brightstudent/backend/wiki/requirements)
 * [Design and styling](https://github.com/brightstudent/backend/wiki/Design-and-styling)
 * [Interface](https://github.com/brightstudent/backend/wiki/Interface)
 
