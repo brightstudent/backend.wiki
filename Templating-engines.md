@@ -50,3 +50,7 @@ EJS files are saved with the .ejs file extension.
     placeholder='Enter a search term...'
   )
 ```
+
+## My choice
+<img width="1340" alt="image" src="https://user-images.githubusercontent.com/70577787/176701873-89e4cdb9-564f-4b30-b62f-cdfc3f1a3a4e.png">
+**Source:** [https://www.npmtrends.com/ejs-vs-handlebars-vs-pug](https://www.npmtrends.com/ejs-vs-handlebars-vs-pug)
