@@ -1,5 +1,5 @@
 ### Taget audience
 
-![image](https://user-images.githubusercontent.com/70577787/176637454-4a80e65e-ac80-44e1-b6b5-f0d019a0e118.png)
+![image](https://user-images.githubusercontent.com/70577787/176637580-ed08c95f-4578-4eea-9558-74ec3d4ec086.png)
 
 Dit concept is bedoeld voor foodies, food reviewers en city trippers. Je ziet op de app namelijk meteen wat je op je bord kun verwachten. En in de detail pagina kun je ook nog eens zien wat je er aan kwijt bent. Dit is meestal ook wat je doet als je aan het backpacken bent. Je kijkt naar wat mensen op tafel hebben en neemt een kijkje door het menu buiten. Het enige probleem is dat je steeds moet lopen. En hetzelfde moet doen bij meerdere restaurants. En soms loop je ook een straatje in waar geen restaurant te vinden is. Dit is de reden waarom ik besloot om deze app te maken. Ik wil al die handelingen in een plek bij elkaar brengen op basis van je locatie, zodat je geen stap hoeft te zetten.
